@@ -1,0 +1,24 @@
+{
+  "name": "speaker_bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "pm2 start node bot.js --name spkbot",
+    "stop": "pm2 stop spkbot && pm2 delete spkbot",
+    "dev": "node bot.js",
+    "logs": "pm2 logs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "fluent-ffmpeg": "^2.1.3",
+    "pm2": "^6.0.13",
+    "queue": "^7.0.0",
+    "speaker": "^0.5.5",
+    "telegraf": "^4.16.3",
+    "wav": "^1.0.2"
+  }
+}
