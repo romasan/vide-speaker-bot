@@ -1,1 +1,1 @@
-# vide-speaker-bot
+# vibe-speaker-bot
